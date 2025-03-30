@@ -18,4 +18,3 @@ public class GameManager : MonoBehaviour {
 }
 ```
 
-For full API details, visit the [API Documentation](https://github.com/F4nt4stic-Four/fantastic4/wiki/API-Documentation).
