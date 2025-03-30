@@ -1,4 +1,4 @@
-## 📂 Folder Structure
+## Folder Structure
 ```
 fantastic4/
 │── Assets/               # Game assets (models, textures, sounds)
@@ -9,7 +9,7 @@ fantastic4/
 │── README.md             # Project overview
 ```
 
-## 🔧 Core Components
+##  Core Components
 - **GameManager.cs** – Controls game state.
 - **PlayerController.cs** – Handles player movement and interactions.
 - **PhysicsEngine.cs** – Implements space physics.
