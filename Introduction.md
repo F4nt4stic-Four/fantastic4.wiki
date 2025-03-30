@@ -1,6 +1,6 @@
 # Introduction
 
-## What is Fantastic4?
+## What is Fantastic4 ?
 **Fantastic4** is a space exploration game developed using **Unity**. Players can explore different planets, navigate through space, and experience realistic physics and planetary interactions.
 
 ## Features
